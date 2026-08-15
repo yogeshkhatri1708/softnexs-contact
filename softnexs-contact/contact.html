@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contact Us | Softnexs Technologies</title>
+    <meta name="description" content="Get in touch with Softnexs Technologies. Reach out for Agentic AI solutions, certification courses, and enterprise consultation.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body>
+
+    <!-- ====== Header ====== -->
+    <header>
+        <div class="logo">
+            <a href="index.html" class="logo-brand">
+                <div class="logo-icon-box">S</div>
+                <div class="logo-text">Softnexs<span>.</span></div>
+            </a>
+        </div>
+
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="corses.html">Courses</a>
+            <a href="projects.html">Projects</a>
+            <a href="index.html#blogs">Blogs</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="login-btn" onclick="window.location.href='login.html'">
+                <i class="fas fa-lock"></i> Login
+            </button>
+            <button class="icon-btn chatbot-icon" title="Ask AI Assistant">
+                <i class="fas fa-comment-dots"></i>
+            </button>
+            <button class="icon-btn" id="themeToggleBtn" title="Toggle Theme">🌙</button>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="index.html#about"><i class="fas fa-info-circle"></i> About</a>
+            <a href="corses.html"><i class="fas fa-graduation-cap"></i> Courses</a>
+            <a href="projects.html"><i class="fas fa-laptop-code"></i> Projects</a>
+            <a href="index.html#blogs"><i class="fas fa-newspaper"></i> Blogs</a>
+            <a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </div>
+
+    <!-- ====== Hero ====== -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1 class="hero-title">
+                Get in <span class="gradient-text">Touch</span>
+            </h1>
+            <p class="hero-subtitle">
+                Have a question, project idea, or want to explore our certification programs? We'd love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- ====== Quick Contact Strip ====== -->
+    <section class="quick-strip-section">
+        <div class="container">
+            <div class="quick-strip">
+                <a href="mailto:contact@softnexs.com" class="strip-item copy-trigger" data-copy="contact@softnexs.com">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@softnexs.com</span>
+                </a>
+                <a href="tel:+919876543210" class="strip-item copy-trigger" data-copy="+91 98765 43210">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98765 43210</span>
+                </a>
+                <div class="strip-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>New Delhi, India</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Main Contact Section (Minimal) ====== -->
+    <section class="contact-main-section">
+        <div class="container">
+            <div class="contact-layout">
+
+                <!-- Form -->
+                <div class="form-card">
+                    <div class="form-header">
+                        <h2>Send a Message</h2>
+                        <p>We typically respond within 2 hours during business days.</p>
+                    </div>
+
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="fullName">Name <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <input type="text" id="fullName" class="form-input" placeholder="Your full name" required>
+                                    <i class="fas fa-user input-icon"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="emailAddress">Email <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <input type="email" id="emailAddress" class="form-input" placeholder="you@company.com" required>
+                                    <i class="fas fa-envelope input-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="phoneNumber">Phone Number</label>
+                                <div class="input-wrapper">
+                                    <input type="tel" id="phoneNumber" class="form-input" placeholder="+91 98765 00000">
+                                    <i class="fas fa-phone-alt input-icon"></i>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="courseSelect">Course of Interest</label>
+                                <div class="input-wrapper">
+                                    <select id="courseSelect" class="form-select">
+                                        <option value="">Select a course (Optional)</option>
+                                        <option value="Agentic AI &amp; LLMs">Agentic AI &amp; LLMs</option>
+                                        <option value="DevOps Engineering">DevOps Engineering</option>
+                                        <option value="Data Science">Data Science</option>
+                                        <option value="Interview Bootcamp">Interview Bootcamp</option>
+                                    </select>
+                                    <i class="fas fa-graduation-cap input-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="subjectSelect">Subject</label>
+                            <div class="input-wrapper">
+                                <select id="subjectSelect" class="form-select">
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="AI &amp; ML Solutions">AI &amp; ML Solutions</option>
+                                    <option value="Certification Courses">Certification Courses</option>
+                                    <option value="Enterprise Software">Enterprise Software</option>
+                                    <option value="Corporate Training">Corporate Training</option>
+                                    <option value="Career Opportunities">Career Opportunities</option>
+                                </select>
+                                <i class="fas fa-tag input-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" class="form-textarea" placeholder="Tell us about your project or question..." required></textarea>
+                            <div class="input-helper">
+                                <span></span>
+                                <span id="charCount">0 / 1000</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="contact-sidebar">
+
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-clock"></i> Business Hours</h3>
+                        <ul class="hours-list">
+                            <li>
+                                <span>Monday – Saturday</span>
+                                <span>9:00 AM – 7:00 PM IST</span>
+                            </li>
+                            <li>
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </li>
+                        </ul>
+                        <div class="live-clock">
+                            <i class="fas fa-globe-asia"></i>
+                            <span id="time-blr">Loading...</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3><i class="fas fa-share-alt"></i> Follow Us</h3>
+                        <div class="socials-box">
+                            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-circle-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com" target="_blank" rel="noopener" class="social-circle-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://youtube.com" target="_blank" rel="noopener" class="social-circle-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-circle-btn" title="X"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://discord.com" target="_blank" rel="noopener" class="social-circle-btn" title="Discord"><i class="fab fa-discord"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FAQ ====== -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item active">
+                    <button class="faq-question">
+                        <span>How quickly can Softnexs begin work on a custom AI project?</span>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>After an initial discovery call, our team delivers a detailed proposal and prototype timeline within 48–72 hours.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are the certification courses self-paced or mentor-led?</span>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All courses feature live weekend mentoring from industry practitioners along with 24/7 access to lab environments and recorded sessions.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer customized corporate training?</span>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes — we design tailor-made bootcamps for teams transitioning to LLM architectures, modern DevOps, and AI engineering practices.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your typical engagement and payment structure?</span>
+                        <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We work with milestone-based agreements, dedicated sprint teams, or fixed-scope contracts depending on your requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Google Maps Embed ====== -->
+    <section class="map-section">
+        <div class="container">
+            <div class="map-wrapper">
+                <div class="map-header">
+                    <div class="map-header-text">
+                        <h3>Visit Our Office</h3>
+                        <p>Connaught Place, New Delhi 110001</p>
+                    </div>
+                    <a href="https://www.google.com/maps/place/New+Delhi,+Delhi/" target="_blank" rel="noopener" class="directions-btn">
+                        <i class="fas fa-directions"></i> Get Directions
+                    </a>
+                </div>
+                <div class="map-embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.83923192776!2d77.06889754725782!3d28.52728034389636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Softnexs Technologies Office Location - New Delhi">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Footer ====== -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 16px;">
+                        <div class="logo-brand">
+                            <div class="logo-icon-box">S</div>
+                            <div class="logo-text">Softnexs<span>.</span></div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.88rem; line-height: 1.6; margin-bottom: 20px;">
+                        Premier engineering accelerator specializing in Agentic AI, full-stack intelligence, and scalable cloud solutions.
+                    </p>
+                    <div class="socials-box">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-circle-btn social-circle-btn--sm"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-circle-btn social-circle-btn--sm"><i class="fab fa-github"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-circle-btn social-circle-btn--sm"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="corses.html">All Courses</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Top Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="corses.html">Agentic AI &amp; LLMs</a></li>
+                        <li><a href="corses.html">DevOps Engineering</a></li>
+                        <li><a href="corses.html">Data Science</a></li>
+                        <li><a href="corses.html">Interview Bootcamp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for weekly AI insights and workshop invitations.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed!', 'success'); this.reset();">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 Softnexs Technologies Pvt Ltd. All rights reserved.</div>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container"></div>
+    <script src="assets/js/contact.js"></script>
+</body>
+</html>
